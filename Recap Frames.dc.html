@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:#efeee9}
+</style>
+</helmet>
+<div style="font-family:Inter,'IBM Plex Sans Thai',sans-serif;color:#37352f;padding:56px 64px 90px;-webkit-font-smoothing:antialiased">
+
+  <div style="display:flex;align-items:center;gap:11px;margin-bottom:6px">
+    <span style="width:26px;height:26px;border-radius:6px;background:#37352f;display:flex;align-items:center;justify-content:center;flex:none">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+    </span>
+    <h1 style="margin:0;font-size:22px;font-weight:700;letter-spacing:-.02em">Recap · ภาพรวมทุกหน้า</h1>
+  </div>
+  <p style="margin:0 0 34px;font-size:14px;line-height:1.85;color:#787774;max-width:640px">ทั้ง 6 หน้าจอวางเรียงให้ดูพร้อมกัน แต่ละเฟรมเป็นแอปจริง คลิกใช้งานในเฟรมได้ ซูมออกเพื่อดูทั้งหมด หรือซูมเข้าเพื่อดูรายละเอียด</p>
+
+  <div style="display:flex;gap:56px;align-items:flex-start">
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">01</span>
+        <span style="font-size:15px;font-weight:600">หน้าหลัก · Home</span>
+        <span style="font-size:13px;color:#9b9a97">จดงาน + สรุปเช้านี้</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="home" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">02</span>
+        <span style="font-size:15px;font-weight:600">จดงาน · Quick note</span>
+        <span style="font-size:13px;color:#9b9a97">พิมพ์ + เลือกสถานะ + โปรเจกต์</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="capture" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">03</span>
+        <span style="font-size:15px;font-weight:600">สรุป · Stand-up</span>
+        <span style="font-size:13px;color:#9b9a97">เมื่อวาน/วันนี้/ติดขัด + ส่งออก</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="summary" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">04</span>
+        <span style="font-size:15px;font-weight:600">ประวัติ · History</span>
+        <span style="font-size:13px;color:#9b9a97">จัดกลุ่มตามวัน + ค้นหา</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="history" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">05</span>
+        <span style="font-size:15px;font-weight:600">สถานะว่าง · Empty</span>
+        <span style="font-size:13px;color:#9b9a97">ยังไม่มีบันทึก</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="home" empty-demo="true" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:9px">
+        <span style="font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;background:#37352f;color:#fff;width:24px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center">06</span>
+        <span style="font-size:15px;font-weight:600">ข้อผิดพลาด · Error 404</span>
+        <span style="font-size:13px;color:#9b9a97">ลิงก์เสีย/หมดอายุ</span>
+      </div>
+      <div style="width:1240px;border:1px solid #dcdad3;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 40px rgba(15,15,15,.08)">
+        <dc-import name="Recap" screen="error" hint-size="1240px,880px"></dc-import>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
