@@ -11,6 +11,8 @@ Release: https://github.com/papayiw-git/recap/releases/tag/v0.1.0
 
 ## Screenshots
 
+![Recap design overview](screenshots/recap-design-overview.png)
+
 | Direction A | Direction B |
 | --- | --- |
 | ![Recap Direction A](screenshots/recap-direction-a.png) | ![Recap Direction B](screenshots/recap-direction-b.png) |

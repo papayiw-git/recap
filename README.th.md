@@ -11,6 +11,8 @@ Release: https://github.com/papayiw-git/recap/releases/tag/v0.1.0
 
 ## ภาพประกอบ
 
+![Recap design overview](screenshots/recap-design-overview.png)
+
 | แบบ A | แบบ B |
 | --- | --- |
 | ![Recap แบบ A](screenshots/recap-direction-a.png) | ![Recap แบบ B](screenshots/recap-direction-b.png) |
